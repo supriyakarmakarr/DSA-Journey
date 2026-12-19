@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" role="img" aria-label="Pattern progress chart for DSA Journey">
+  <!--
+    HOW TO UPDATE
+    Each row has a fill rect. Its width goes up to 420 (full bar = target).
+    Change the two numbers in the row:
+      1. the rect width in <animate ... to="0">  ->  solved / target * 420
+      2. the count text, e.g. "0 / 10"
+    Target per pattern is 10 problems. Change it if you like.
+  -->
+  <defs>
+    <filter id="wobble" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="11" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3"/>
+    </filter>
+  </defs>
+  <style>
+    .hand { font-family: "Segoe Print", "Bradley Hand", "Comic Sans MS", "Chalkboard SE", cursive; fill: #2b2b2b; }
+    .track { fill: none; stroke: #2b2b2b; stroke-width: 2.5; }
+    .fill { fill: #2a9d8f; }
+  </style>
+
+  <rect width="900" height="470" fill="#f6f1e4"/>
+  <rect x="8" y="8" width="884" height="454" rx="10" fill="none" stroke="#2b2b2b" stroke-width="2.5" filter="url(#wobble)"/>
+
+  <g filter="url(#wobble)">
+    <text class="hand" x="40" y="62" font-size="32" font-weight="700">Pattern progress</text>
+    <path d="M40 74 C 140 68, 240 78, 330 70" stroke="#f4c542" stroke-width="8" fill="none" stroke-linecap="round" opacity="0.9"/>
+
+    <!-- row template: label, track, fill, count -->
+    <g>
+      <text class="hand" x="40" y="128" font-size="21">Two Pointers</text>
+      <rect class="track" x="320" y="108" width="420" height="26" rx="5"/>
+      <rect class="fill" x="320" y="108" width="0" height="26" rx="5"><animate attributeName="width" from="0" to="0" dur="1.4s" fill="freeze"/></rect>
+      <text class="hand" x="765" y="128" font-size="20">0 / 10</text>
+    </g>
+    <g>
+      <text class="hand" x="40" y="172" font-size="21">Sliding Window</text>
+      <rect class="track" x="320" y="152" width="420" height="26" rx="5"/>
+      <rect class="fill" x="320" y="152" width="0" height="26" rx="5"><animate attributeName="width" from="0" to="0" dur="1.4s" fill="freeze"/></rect>
+      <text class="hand" x="765" y="172" font-size="20">0 / 10</text>
+    </g>
+    <g>
+      <text class="hand" x="40" y="216" font-size="21">Binary Search</text>
+      <rect class="track" x="320" y="196" width="420" height="26" rx="5"/>
+      <rect class="fill" x="320" y="196" width="0" height="26" rx="5"><animate attributeName="width" from="0" to="0" dur="1.4s" fill="freeze"/></rect>
+      <text class="hand" x="765" y="216" font-size="20">0 / 10</text>
+    </g>
+    <g>
+      <text class="hand" x="40" y="260" font-size="21">Prefix Sum</text>
+      <rect class="track" x="320" y="240" width="420" height="26" rx="5"/>
+      <rect class="fill" x="320" y="240" width="0" height="26" rx="5"><animate attributeName="width" from="0" to="0" dur="1.4s" fill="freeze"/></rect>
+      <text class="hand" x="765" y="260" font-size="20">0 / 10</text>
+    </g>
+    <g>
+      <text class="hand" x="40" y="304" font-size="21">Stack and Queue</text>
+      <rect class="track" x="320" y="284" width="420" height="26" rx="5"/>
+      <rect class="fill" x="320" y="284" width="0" height="26" rx="5"><animate attributeName="width" from="0" to="0" dur="1.4s" fill="freeze"/></rect>
+      <text class="hand" x="765" y="304" font-size="20">0 / 10</text>
+    </g>
+    <g>
+      <text class="hand" x="40" y="348" font-size="19">Recursion and Backtracking</text>
+      <rect class="track" x="320" y="328" width="420" height="26" rx="5"/>
+      <rect class="fill" x="320" y="328" width="0" height="26" rx="5"><animate attributeName="width" from="0" to="0" dur="1.4s" fill="freeze"/></rect>
+      <text class="hand" x="765" y="348" font-size="20">0 / 10</text>
+    </g>
+    <g>
+      <text class="hand" x="40" y="392" font-size="21">BFS and DFS</text>
+      <rect class="track" x="320" y="372" width="420" height="26" rx="5"/>
+      <rect class="fill" x="320" y="372" width="0" height="26" rx="5"><animate attributeName="width" from="0" to="0" dur="1.4s" fill="freeze"/></rect>
+      <text class="hand" x="765" y="392" font-size="20">0 / 10</text>
+    </g>
+    <g>
+      <text class="hand" x="40" y="436" font-size="21">Dynamic Programming</text>
+      <rect class="track" x="320" y="416" width="420" height="26" rx="5"/>
+      <rect class="fill" x="320" y="416" width="0" height="26" rx="5"><animate attributeName="width" from="0" to="0" dur="1.4s" fill="freeze"/></rect>
+      <text class="hand" x="765" y="436" font-size="20">0 / 10</text>
+    </g>
+
+    <!-- bobbing "start here" arrow -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0; 10 0; 0 0" dur="1.2s" repeatCount="indefinite"/>
+      <text class="hand" x="590" y="64" font-size="20" fill="#e4572e" style="fill:#e4572e">start here</text>
+      <path d="M690 58 C 710 58, 724 72, 726 96 M716 88 L726 98 L736 88" stroke="#e4572e" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>
