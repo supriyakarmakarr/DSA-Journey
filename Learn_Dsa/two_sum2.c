@@ -14,12 +14,8 @@ int* twoSum(int numbers[], int n, int target, int* returnSize) {
             return result;
         }
 
-        else if(sum < target) {
-            left++;
-        }
-        else {
-            right--;
-        }
+        else if(sum < target) left++;
+        else right--;
     }
 
     free(result);
