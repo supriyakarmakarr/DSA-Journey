@@ -72,3 +72,20 @@ int main() {
 //     return 0;
 // }
 
+/*Initialize two pointers: left = 0 and right = n - 1.
+
+Calculate the sum of elements at both pointers: numbers[left] + numbers[right].
+
+If sum == target, return both indices (left + 1, right + 1).
+
+If sum < target, increment left.
+
+Why? The array is sorted, so moving left forward increases the sum.
+
+If sum > target, decrement right.
+
+Why? Moving right backward decreases the sum.
+
+Continue until the target sum is found.
+
+Remember: Left increases the sum, right decreases the sum. Use the sorted property to eliminate unnecessary comparisons.*/
