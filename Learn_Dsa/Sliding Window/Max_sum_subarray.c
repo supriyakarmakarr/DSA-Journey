@@ -8,8 +8,7 @@ int maxsubarraySum(int *num,int n,int k){
         low++;
         high++;
         if(high == n) break;
-        sum -= num[low -1];
-        sum += num[high];
+        sum = sum - num[low -1] + num[high];
     }
     return res;
 }
